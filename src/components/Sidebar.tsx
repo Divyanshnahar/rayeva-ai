@@ -203,7 +203,7 @@ export function Sidebar() {
           <span
             style={{ fontSize: "11px", color: "var(--text-muted)" }}
           >
-            gemini-1.5-flash
+            gemini-2.5-flash
           </span>
         </div>
       </div>

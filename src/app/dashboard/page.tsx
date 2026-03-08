@@ -66,7 +66,7 @@ export default async function DashboardPage() {
         className="animate-fade-up animation-delay-200"
         style={{ display: "flex", gap: "10px", marginBottom: "28px" }}
       >
-        <ProviderBadge label="Gemini 1.5 Flash" icon="✦" color="var(--accent)" />
+        <ProviderBadge label="Gemini 2.5 Flash" icon="✦" color="var(--accent)" />
         <ProviderBadge label="Neon PostgreSQL" icon="⬡" color="#50E3C2" />
       </div>
 
